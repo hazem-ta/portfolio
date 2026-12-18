@@ -6,17 +6,17 @@
     <meta name="theme-color" content="#0a192f" />
     <meta
       name="description"
-      content="Hazem Ahmed is a software developer in Cairo building web applications, REST APIs, and reliable software with JavaScript, Java, C++, and modern databases."
+      content="Hazem Ahmed is a Full-Stack Developer in Cairo building multi-tenant web applications, REST APIs, and production websites with TypeScript, React, Node.js, NestJS, PostgreSQL, and MongoDB."
     />
     <meta name="author" content="Hazem Ahmed" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://hazem-ta.github.io/portfolio/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Hazem Ahmed | Software Developer" />
+    <meta property="og:title" content="Hazem Ahmed | Full-Stack Developer" />
     <meta
       property="og:description"
-      content="Software developer building useful web products, APIs, and dependable systems."
+      content="Full-Stack Developer building scalable web applications, multi-tenant APIs, and dependable systems."
     />
     <meta property="og:url" content="https://hazem-ta.github.io/portfolio/" />
     <meta
@@ -25,17 +25,17 @@
     />
     <meta property="og:image:alt" content="Portrait of Hazem Ahmed" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Hazem Ahmed | Software Developer" />
+    <meta name="twitter:title" content="Hazem Ahmed | Full-Stack Developer" />
     <meta
       name="twitter:description"
-      content="Software developer building useful web products, APIs, and dependable systems."
+      content="Full-Stack Developer building scalable web applications, multi-tenant APIs, and dependable systems."
     />
     <meta
       name="twitter:image"
       content="https://hazem-ta.github.io/portfolio/profile.jpeg"
     />
 
-    <title>Hazem Ahmed | Software Developer</title>
+    <title>Hazem Ahmed | Full-Stack Developer</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -52,31 +52,41 @@
         "name": "Hazem Ahmed",
         "url": "https://hazem-ta.github.io/portfolio/",
         "image": "https://hazem-ta.github.io/portfolio/profile.jpeg",
-        "jobTitle": "Software Developer",
+        "jobTitle": "Full-Stack Developer",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Cairo",
           "addressCountry": "EG"
         },
         "email": "mailto:hazem.hox@gmail.com",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Zagazig University"
-        },
+        "alumniOf": [
+          {
+            "@type": "EducationalOrganization",
+            "name": "Information Technology Institute (ITI)"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Zagazig University"
+          }
+        ],
         "sameAs": [
           "https://github.com/hazem-ta",
-          "https://www.linkedin.com/in/hazem-ahmed-hox/"
+          "https://www.linkedin.com/in/hazem-ahmed-hox/",
+          "https://leetcode.com/u/hazem_hox/"
         ],
         "knowsAbout": [
+          "TypeScript",
           "JavaScript",
-          "Node.js",
-          "Express.js",
           "React",
-          "Java",
-          "C++",
-          "REST APIs",
+          "Node.js",
+          "NestJS",
+          "Express.js",
+          "PostgreSQL",
+          "Drizzle ORM",
           "MongoDB",
-          "PostgreSQL"
+          "Redis",
+          "Docker",
+          "REST APIs"
         ]
       }
     </script>
@@ -131,12 +141,13 @@
           <p class="eyebrow">Hello, I'm Hazem.</p>
           <h1 id="hero-title">I build software that works <em>clearly.</em></h1>
           <p class="hero-intro">
-            Computer Science graduate and software developer based in Cairo. I
-            turn practical ideas into maintainable web applications, REST APIs,
-            and responsive digital experiences.
+            Full-Stack Developer, Computer Science graduate, and ITI Open Source
+            Track trainee based in Cairo. I build multi-tenant web applications,
+            secure REST APIs, and fast production websites with TypeScript,
+            React, Node.js, NestJS, and PostgreSQL.
           </p>
           <div class="availability">
-            <span aria-hidden="true"></span> Open to software development
+            <span aria-hidden="true"></span> Open to full-stack development
             opportunities
           </div>
           <div class="hero-actions">
@@ -199,10 +210,10 @@
       </section>
 
       <aside class="proof-bar" aria-label="Professional highlights">
-        <div><strong>2025</strong><span>Computer Science graduate</span></div>
-        <div><strong>3</strong><span>Featured engineering projects</span></div>
+        <div><strong>7+</strong><span>Production client websites</span></div>
+        <div><strong>30%</strong><span>Site payload size reduction</span></div>
         <div>
-          <strong>Web Roots</strong><span>Professional web experience</span>
+          <strong>ITI</strong><span>9-Month Open Source Track</span>
         </div>
       </aside>
 
@@ -225,16 +236,87 @@
         <div class="featured-projects">
           <article class="project project-featured reveal">
             <div
+              class="project-visual visual-api"
+              role="img"
+              aria-label="Stylized Shelf Sync POS multi-tenant API preview"
+            >
+              <div class="api-request">
+                <span>POST</span><code>/api/sales · RLS</code><b>201 OK</b>
+              </div>
+              <div class="api-body">
+                <ol>
+                  <li>{</li>
+                  <li>&nbsp;&nbsp;"tenant": <q>org_cairo_store</q>,</li>
+                  <li>&nbsp;&nbsp;"totalPiastres": <em>48500</em>,</li>
+                  <li>&nbsp;&nbsp;"rlsIsolated": <em>true</em></li>
+                  <li>}</li>
+                </ol>
+                <div class="api-endpoints">
+                  <span>NestJS</span><span>React</span><span>Neon RLS</span
+                  ><span>Drizzle</span><span>Clerk</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">Featured project / 01</p>
+              <h3>Shelf Sync POS</h3>
+              <p>
+                A multi-tenant cloud SaaS POS and store management platform
+                built as a pnpm TypeScript monorepo with an Arabic RTL
+                interface, paired with an offline-first Windows edition.
+              </p>
+              <ul class="project-points">
+                <li>
+                  Database-enforced tenant isolation using PostgreSQL Row-Level
+                  Security and Clerk Organizations RBAC (owner, manager, cashier)
+                </li>
+                <li>
+                  Float-free BIGINT accounting, PostgreSQL advisory locks,
+                  Idempotency-Key protection, S3 object storage, and Upstash
+                  Redis rate limiting
+                </li>
+                <li>
+                  Vitest unit and live RLS integration tests, plus a companion
+                  offline-first edition with split payments and one-click backups
+                </li>
+              </ul>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>TypeScript</li>
+                <li>NestJS</li>
+                <li>React</li>
+                <li>PostgreSQL (RLS)</li>
+                <li>Drizzle ORM</li>
+                <li>Docker</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/hazem-ta/shelf-sync-pos"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Cloud SaaS <span aria-hidden="true">↗</span></a
+                >
+                <a
+                  href="https://github.com/hazem-ta/shelf-sync-local"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Offline App <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project project-reverse reveal">
+            <div
               class="project-visual visual-shortener"
               role="img"
-              aria-label="Stylized URL Shortener dashboard preview"
+              aria-label="Stylized Nano URL dashboard preview"
             >
               <div class="browser-bar">
-                <i></i><i></i><i></i><span>linkly / dashboard</span>
+                <i></i><i></i><i></i><span>nano-url / dashboard</span>
               </div>
               <div class="mock-dashboard">
                 <div class="mock-sidebar">
-                  <b>li.</b><span></span><span></span><span></span>
+                  <b>nu.</b><span></span><span></span><span></span>
                 </div>
                 <div class="mock-main">
                   <small>YOUR LINKS</small>
@@ -243,33 +325,36 @@
                     hazem.dev/my-project <b>Shorten</b>
                   </div>
                   <div class="mock-row">
-                    <span>li.dev/a8f2</span><i></i><strong>128 clicks</strong>
+                    <span>nu.dev/a8f2</span><i></i><strong>128 clicks</strong>
                   </div>
                   <div class="mock-row">
-                    <span>li.dev/node-api</span><i></i
+                    <span>nu.dev/node-api</span><i></i
                     ><strong>64 clicks</strong>
                   </div>
                 </div>
               </div>
             </div>
             <div class="project-copy">
-              <p class="project-number">Featured project / 01</p>
-              <h3>URL Shortener</h3>
+              <p class="project-number">Featured project / 02</p>
+              <h3>Nano URL</h3>
               <p>
-                A full-stack link management product with user accounts, JWT
-                authentication, click tracking, and a responsive dashboard. The
-                Express API and MongoDB models keep each user's links private
-                and manageable.
+                A full-stack link management and analytics application built
+                with React, Node.js, Express, and MongoDB. Exposes 8 REST
+                endpoints with nanoid short codes and a responsive paginated
+                dashboard.
               </p>
               <ul class="project-points">
                 <li>
-                  Registration and login with hashed passwords and JWT sessions
+                  JWT authentication with bcrypt password hashing, Helmet
+                  security headers, input validation, and rate limiting
                 </li>
                 <li>
-                  Authenticated URL creation, listing, deletion, and redirects
+                  Authenticated URL creation, paginated listing, one-click
+                  copying, deletion, and short-code redirects
                 </li>
                 <li>
-                  Per-link click counts presented through a React dashboard
+                  Per-link click analytics presented through a responsive React
+                  interface
                 </li>
               </ul>
               <ul class="tech-list" aria-label="Technologies used">
@@ -281,7 +366,7 @@
               </ul>
               <div class="project-links">
                 <a
-                  href="https://github.com/hazem-ta/url-shortener"
+                  href="https://github.com/hazem-ta/nano-url"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Source code <span aria-hidden="true">↗</span></a
@@ -290,7 +375,7 @@
             </div>
           </article>
 
-          <article class="project project-reverse reveal">
+          <article class="project project-featured reveal">
             <div
               class="project-visual visual-fawry"
               role="img"
@@ -312,7 +397,7 @@ Shipping          30.0
 Amount           300.0</code></pre>
             </div>
             <div class="project-copy">
-              <p class="project-number">Featured project / 02</p>
+              <p class="project-number">Featured project / 03</p>
               <h3>Fawry E-commerce Challenge</h3>
               <p>
                 A Java checkout simulation created for the Fawry Rise Journey
@@ -341,63 +426,6 @@ Amount           300.0</code></pre>
               <div class="project-links">
                 <a
                   href="https://github.com/hazem-ta/fawry-quantum-internship-challenge-3"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Source code <span aria-hidden="true">↗</span></a
-                >
-              </div>
-            </div>
-          </article>
-
-          <article class="project project-featured reveal">
-            <div
-              class="project-visual visual-api"
-              role="img"
-              aria-label="Stylized Jokes API request and response preview"
-            >
-              <div class="api-request">
-                <span>GET</span><code>/filter?type=Science</code><b>200 OK</b>
-              </div>
-              <div class="api-body">
-                <ol>
-                  <li>{</li>
-                  <li>&nbsp;&nbsp;"id": <em>14</em>,</li>
-                  <li>&nbsp;&nbsp;"type": <q>Science</q>,</li>
-                  <li>
-                    &nbsp;&nbsp;"text": <q>Why don't scientists trust atoms?</q>
-                  </li>
-                  <li>}</li>
-                </ol>
-                <div class="api-endpoints">
-                  <span>GET</span><span>POST</span><span>PUT</span
-                  ><span>PATCH</span><span>DELETE</span>
-                </div>
-              </div>
-            </div>
-            <div class="project-copy">
-              <p class="project-number">Featured project / 03</p>
-              <h3>Jokes REST API</h3>
-              <p>
-                An Express API for managing and exploring a collection of jokes.
-                It provides complete CRUD behavior, random selection, category
-                filtering, partial updates, and protected bulk deletion.
-              </p>
-              <ul class="project-points">
-                <li>
-                  Eight REST endpoints with appropriate request parameters
-                </li>
-                <li>Full and partial resource updates through PUT and PATCH</li>
-                <li>Filtering by category plus random resource retrieval</li>
-              </ul>
-              <ul class="tech-list" aria-label="Technologies used">
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>REST</li>
-                <li>JavaScript</li>
-              </ul>
-              <div class="project-links">
-                <a
-                  href="https://github.com/hazem-ta/jokes-api"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Source code <span aria-hidden="true">↗</span></a
@@ -442,24 +470,26 @@ Amount           300.0</code></pre>
                 <h3>Web Developer <span>@ Web Roots</span></h3>
                 <p>Part-time · Cairo, Egypt</p>
               </div>
-              <time datetime="2026-03">Mar 2026 — Present</time>
+              <time datetime="2026-03">Mar 2026 — Aug 2026</time>
             </div>
             <ul class="experience-list">
               <li>
-                Develop, deploy, and maintain responsive WordPress websites
-                while managing domain and hosting configurations.
+                Engineered, deployed, and maintained 7+ responsive WordPress
+                client websites while managing domain, hosting, and third-party
+                API and payment gateway integrations.
               </li>
               <li>
-                Customize themes and plugins around business requirements and
-                integrate APIs, payment gateways, and forms.
+                Optimized site speed, caching, and Core Web Vitals, reducing
+                overall website payload size by 30% across production sites.
               </li>
               <li>
-                Improve site delivery through caching, image optimization, and
-                Core Web Vitals work.
+                Diagnosed and rescued a failed WordPress production migration,
+                recovering client work and preventing data loss.
               </li>
               <li>
-                Partner with designers to implement interfaces while handling
-                security, maintenance, and troubleshooting.
+                Collaborated with designers on modern UI/UX while conducting
+                ongoing security checks, theme/plugin reviews, and routine
+                maintenance.
               </li>
             </ul>
           </article>
@@ -486,15 +516,14 @@ Amount           300.0</code></pre>
             </p>
             <p>
               I earned a Bachelor of Science in Computer Science and Mathematics
-              from Zagazig University in 2025. My studies built a foundation in
-              algorithms, object-oriented programming, operating systems,
-              networks, and databases.
+              from Zagazig University in 2025, and I am currently a 9-Month Open
+              Source Track trainee at the Information Technology Institute
+              (ITI).
             </p>
             <p>
-              Today, I build across the web stack and continue strengthening my
-              software engineering fundamentals. I am interested in
-              opportunities where I can contribute, learn from experienced
-              teams, and take ownership of useful software.
+              Today, I build full-stack web applications with TypeScript, React,
+              Node.js, NestJS, and PostgreSQL, focusing on clean architecture,
+              security, and dependable production delivery.
             </p>
             <a class="text-link" href="mailto:hazem.hox@gmail.com"
               >Let's work together <span aria-hidden="true">↗</span></a
@@ -504,33 +533,33 @@ Amount           300.0</code></pre>
           <div class="skills-panel reveal">
             <p class="skills-label">Technologies I work with</p>
             <div class="skill-group">
-              <h3>Applications &amp; APIs</h3>
+              <h3>Backend &amp; frontend</h3>
               <ul>
-                <li>Node.js</li>
-                <li>Express.js</li>
-                <li>React</li>
-                <li>REST APIs</li>
-                <li>HTML &amp; CSS</li>
+                <li>TypeScript &amp; JS</li>
+                <li>Node.js &amp; NestJS</li>
+                <li>Express.js &amp; REST</li>
+                <li>React &amp; TanStack</li>
+                <li>Tailwind CSS</li>
               </ul>
             </div>
             <div class="skill-group">
-              <h3>Languages &amp; data</h3>
+              <h3>Databases &amp; auth</h3>
               <ul>
-                <li>JavaScript</li>
-                <li>Java</li>
-                <li>C++</li>
-                <li>PostgreSQL</li>
-                <li>MongoDB</li>
+                <li>PostgreSQL (RLS)</li>
+                <li>Drizzle ORM</li>
+                <li>MongoDB &amp; Mongoose</li>
+                <li>Upstash Redis</li>
+                <li>JWT &amp; Clerk RBAC</li>
               </ul>
             </div>
             <div class="skill-group">
-              <h3>Tools &amp; foundations</h3>
+              <h3>Tools &amp; delivery</h3>
               <ul>
                 <li>Git &amp; GitHub</li>
-                <li>Docker</li>
-                <li>Linux</li>
-                <li>OOP</li>
-                <li>Data structures</li>
+                <li>Docker &amp; Linux</li>
+                <li>Vitest Testing</li>
+                <li>pnpm Monorepo</li>
+                <li>WordPress</li>
               </ul>
             </div>
           </div>
